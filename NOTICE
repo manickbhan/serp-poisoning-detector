@@ -1,0 +1,27 @@
+SERP poisoning detector v2
+Copyright (C) 2026 Search Atlas
+
+This program, including its model weights, is free software: you can
+redistribute it and/or modify it under the terms of the GNU Affero General
+Public License as published by the Free Software Foundation, version 3
+(see LICENSE), with the additional term below.
+
+This program is distributed in the hope that it will be useful, but WITHOUT
+ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or
+FITNESS FOR A PARTICULAR PURPOSE. See the GNU Affero General Public License
+for more details.
+
+Additional term, under section 7(b) of the GNU Affero General Public
+License version 3:
+
+  Every copy and every modified version of this program, and every network
+  service that lets people use a modified version of it, must keep this
+  notice and must show, in its source and where it displays its legal
+  notices, the attribution:
+
+    Based on the SERP poisoning detector by Search Atlas,
+    <address of the public repository, filled in when it is published>
+
+Under the license itself, anyone who distributes a modified version, or
+lets people use one over a network, must publish that version's complete
+source code under the same license.

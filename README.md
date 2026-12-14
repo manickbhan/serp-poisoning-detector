@@ -136,4 +136,9 @@ The tests check four things:
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+GNU Affero General Public License version 3, see [LICENSE](LICENSE), with one additional
+term in [NOTICE](NOTICE):
+
+- Anyone who changes this detector and shares it must publish the source of their version
+  under the same license. Running a changed version as a web service also counts as sharing.
+- Every copy or changed version must credit the original with a link to this repository.
