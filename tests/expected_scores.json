@@ -1,0 +1,14 @@
+[
+ {
+  "example": "clean-centralia-plumber.json",
+  "score": 0.0008919844532320978,
+  "poisoned": false,
+  "why": "Centralia plumbers for a search targeted at Centralia, WA"
+ },
+ {
+  "example": "poisoned-plumber-near-me-austin.json",
+  "score": 0.9993782851032005,
+  "poisoned": true,
+  "why": "results for Contra Costa CA, Worcester MA, Tuba City AZ, ... for a search targeted at Austin, TX"
+ }
+]

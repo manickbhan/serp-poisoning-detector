@@ -1,0 +1,193 @@
+{
+ "status_code": 20000,
+ "tasks": [
+  {
+   "status_code": 20000,
+   "data": {
+    "api": "serp",
+    "function": "task_get",
+    "se": "google",
+    "se_type": "organic",
+    "location_name": "Austin,Texas,United States",
+    "keyword": "plumber near me",
+    "device": "mobile"
+   },
+   "result": [
+    {
+     "keyword": "plumber near me",
+     "type": "organic",
+     "items": [
+      {
+       "type": "paid",
+       "rank_absolute": 1
+      },
+      {
+       "type": "paid",
+       "rank_absolute": 2
+      },
+      {
+       "type": "paid",
+       "rank_absolute": 3
+      },
+      {
+       "type": "paid",
+       "rank_absolute": 4
+      },
+      {
+       "type": "local_pack",
+       "rank_absolute": 5,
+       "title": "Smart Plumbers Inc. DBA Smart Plumbers & Rooters",
+       "description": "2175 Ronald Street"
+      },
+      {
+       "type": "local_pack",
+       "rank_absolute": 6,
+       "title": "Fluid Dynamics Plumbing, Inc.",
+       "description": "San Jose, CA"
+      },
+      {
+       "type": "local_pack",
+       "rank_absolute": 7,
+       "title": "JM Water Heaters & Drains",
+       "description": ""
+      },
+      {
+       "type": "local_pack",
+       "rank_absolute": 8,
+       "title": "Shogun Plumbing",
+       "description": ""
+      },
+      {
+       "type": "people_also_ask",
+       "rank_absolute": 9,
+       "items": [
+        {
+         "type": "people_also_ask_element",
+         "title": "q0"
+        },
+        {
+         "type": "people_also_ask_element",
+         "title": "q1"
+        },
+        {
+         "type": "people_also_ask_element",
+         "title": "q2"
+        },
+        {
+         "type": "people_also_ask_element",
+         "title": "q3"
+        }
+       ]
+      },
+      {
+       "type": "organic",
+       "rank_group": 1,
+       "rank_absolute": 10,
+       "title": "TOP 10 BEST Plumbing Service in Contra Costa County, CA",
+       "description": "Top 10 Best Plumbing Service Near Contra Costa County, California (Updated 2026) ; Hydroworks Plumbing. 4.4 (7 reviews) ; American Pipe Bursting. 4.9 (37 reviews).",
+       "breadcrumb": "https://m.yelp.com",
+       "url": "https://www.google.com/goto?url=CAESkgEB6zswFX-sABZkjkDva5iLfXmsJsegMClgffsjjDmk7wVap0FtvaQg4QLfy6iopGLJzUZ6EaGLwHPaqMxAm-Z_OARfm6kLeTuXD8pPaZb15qvYfJj3HzKNeFpJcrhzhdDN8BpMz1bm28rbHvyX0d-Bh-9a18vkTi1sClyquHga5omPJmGWSFpR0FHAjeN46z0Wag"
+      },
+      {
+       "type": "organic",
+       "rank_group": 2,
+       "rank_absolute": 11,
+       "title": "Plumbing Arnold, CA - Last Updated October 2026",
+       "description": "Ron Warner Plumbing … 59.6 mi Certified professionals. Free price estimates from local Plumbers",
+       "breadcrumb": "https://m.yelp.com",
+       "url": "https://www.google.com/goto?url=CAESfQHrOzAVuHlGu0GzuVY3CWn-JSJfud6cjVtT1dPrjBWf4O_mQuRMLZ2fQOvy-T2BgnczumlR3Y0uh0E5B6dP0xaLomZGfw7wQiRiRndWDuSXuuODZmCNR8Afj8-C03wljf1kOF46otvMoPNRpdU72C9hOPZptxD0PhaDKGQ-"
+      },
+      {
+       "type": "organic",
+       "rank_group": 3,
+       "rank_absolute": 12,
+       "title": "Plumbing Solano County, CA - Last Updated October 2026",
+       "description": "Free price estimates from local Plumbers. Oak Plumbing - Plumbing near me … 7776 Pleasants Valley Rd, Vacaville, CA 95688. Free price estimates from local ...",
+       "breadcrumb": "https://m.yelp.com",
+       "url": "https://www.google.com/goto?url=CAEShAEB6zswFXRD_8oumouTeB1HpSCWqZA_dqjl5y6MWcEI0_0lqGBTwqatUsvKL_FkTRpkOCXAbdBCPxAd-_33qyEhWszbaGfp7OWo6ygbuxS3RFh0aHUJ-d4b1qNVdcX5cS2bOtrrbLl74I7cbEXIxCb5i0DOYQ7v9GTV0cfe02K6NhT42gA"
+      },
+      {
+       "type": "organic",
+       "rank_group": 4,
+       "rank_absolute": 13,
+       "title": "Top Plumbers in Worcester, MA | Same-Day Repairs",
+       "description": "Searching for plumbing repairs or installation in Worcester, MA? GEM Plumbing & Heating offers same-day service & free replacement estimates.",
+       "breadcrumb": "https://askgem.com",
+       "url": "https://www.google.com/goto?url=CAEScQHrOzAV4oO6hg3rt6DeYMsy0P9PKsaLKDcAxk4hkvfaapuUrCxOz03YjOnlpFM78pS_PBH5yBLeeHuv_lQEak2pdN_AiCspvF_Za7R8uQZb8E8vFU0S97AVKAg5SYUCB-s1kVNGCeaMMWMcGH_EhTg3"
+      },
+      {
+       "type": "organic",
+       "rank_group": 5,
+       "rank_absolute": 14,
+       "title": "7 Best Plumbers in Tuba City, AZ",
+       "description": "Feb 25, 2025 — Top 7 Best Plumbers in Tuba City ; Roto-Rooter. Roto-Rooter Logo · 5440 E Commerce Ave, Flagstaff, AZ 86004 (928) 527-1445 ; Your Plumber, Heating ...",
+       "breadcrumb": "https://todayshomeowner.com",
+       "url": "https://www.google.com/goto?url=CAESegHrOzAVVTlNRqSdkKVUWqh8NoWKC_CCo8uCYGXrSbz5ng_Yati-bo4kShN5A9ZaPzckkoImKw3T0qBHMpGZ0_yVIlpAx1wu12KQM5avI-H3472Zq9LwIpNpvKT8vpiUKX9uR42C6nQZTNFZs4VZz4sSwC9U7BGOu0x9"
+      },
+      {
+       "type": "organic",
+       "rank_group": 6,
+       "rank_absolute": 15,
+       "title": "Plumbing Broussard, LA 70518 - Last Updated September 2026",
+       "description": "We specialize in industrial piping, commercial plumbing maintenance, and residential plumbing repairs. we offer 24/7 weekend emergency plumbing",
+       "breadcrumb": "https://m.yelp.com",
+       "url": "https://www.google.com/goto?url=CAEShgEB6zswFVvkI6jV1TTSMsWOUclsdE6UqAwsIlhirCo4hKBCvz6wGbJsd5-0o2f7LsnxtiMItemN54oYaUYB_YG-0arCIALbOyU_fVVW7B3JN8MZlAL2O-IFMbvtqofs_cX_H2_e0Urk5YzAv1HluVgTxVvsuKeGc9St-bwZooSAkmuvZrRktw"
+      },
+      {
+       "type": "organic",
+       "rank_group": 7,
+       "rank_absolute": 16,
+       "title": "Licensed Nashua Plumber | 24/7 Plumbing in Montana",
+       "description": "Need plumbing services of a local Nashua plumber? Call us immediately! We provide expert 24/7 repairs in Valley County, Montana.",
+       "breadcrumb": "https://plumbers911.com",
+       "url": "https://www.google.com/goto?url=CAESawHrOzAVX1ynSURGmHADp6ACJVngoDVcZxRCQqmUd6IVauKM-ZU1xX13OF7TTn-FQnog3Vn5u3s5ws0hwMSIxpw0kDbWAmBd3ufWnf5CAY2j1jG5xVdp8n1Ox36CchieEEkJ9gl3AAysn10n"
+      },
+      {
+       "type": "organic",
+       "rank_group": 8,
+       "rank_absolute": 17,
+       "title": "THE BEST 10 PLUMBING NEAR ODESSA, WA 99159",
+       "description": "Best Plumbing in Odessa, WA - Last Updated October 2026 - Kysar Mechanical, G.P. Plumbing & Landscaping , All American Plumbing Services, Comfort Heating, ...",
+       "breadcrumb": "https://m.yelp.com",
+       "url": "https://www.google.com/goto?url=CAESfgHrOzAVQNQrvQaBx424zXHwuAT-b4rtMZNioQrHXWqBWnJsZ7qUf6x00exqW95vZqOYf-eBSaiD9begNUVfSkF_22gOP5rtU4W9HQYVAhm5pKFbIza3JbDMtbqRiAQ5qovffl-xYYUGBzSjbbQLRVcnKYMfwFSMkYXPLWeIlQ"
+      },
+      {
+       "type": "organic",
+       "rank_group": 9,
+       "rank_absolute": 18,
+       "title": "Plumbing Augusta, MT - Last Updated October 2026",
+       "description": "J Mattfeld Concrete - Plumbing near me - Augusta, Montana · Straight Flush Drain Solutions - Plumbing near me - Augusta, Montana · Tilleraas Landscape Nursery - ...",
+       "breadcrumb": "https://m.yelp.com",
+       "url": "https://www.google.com/goto?url=CAESfgHrOzAV8SsRtoxLYsZJusx01MPjmrzuL6ap2eoCg1dKVkxLAQBVr-m1IWSGQyYrgKnwzTkCx5_8WnX6h2P_JXirMU1MRtRDZLGz_ewl-FLrYVmF3ILkRJLolU6bj_MVmS8fRnSHh_SkIuGXz24wy6NE74gMFvkg-MUVLSWqRQ"
+      },
+      {
+       "type": "organic",
+       "rank_group": 10,
+       "rank_absolute": 19,
+       "title": "Top-Rated Plumbing Services Experts in Roy, UT",
+       "description": "Read real reviews and see ratings for Roy, UT plumbers for free! This list will help you pick the right pro plumbing in Roy, UT.",
+       "breadcrumb": "https://www.homeadvisor.com",
+       "url": "https://www.google.com/goto?url=CAESdAHrOzAV8s8NjdWnh9leOKntLRhp_WUnMm3yHA2bBlSupSl7YOYYPSXthz2b4T5FNfECWBHY5TmDlogc2Erj4pgSb7VMvN7RGrbuiHRPekYB-0K3Ad1g6sF5VpsUdYtGTsYLo1ohrstqQn2XRUHWOgDsqKC2"
+      },
+      {
+       "type": "related_searches",
+       "rank_absolute": 20,
+       "items": [
+        "r0",
+        "r1",
+        "r2",
+        "r3",
+        "r4",
+        "r5",
+        "r6",
+        "r7",
+        "r8",
+        "r9"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
