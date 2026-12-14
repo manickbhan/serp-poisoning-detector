@@ -195,6 +195,9 @@ def detect(data):
         return "dataforseo"
     if "general" in data and ("organic" in data or "organic_results" in data):
         return "brightdata"
+    # ValueSERP and SerpWow also send ``search_metadata``; only they send ``request_info``.
+    if "request_info" in data and "organic_results" in data:
+        return "valueserp"
     if "search_metadata" in data and "organic_results" in data:
         return "serpapi"
     if "search_parameters" in data and "organic_results" in data:

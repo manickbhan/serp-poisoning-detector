@@ -84,6 +84,11 @@ class OnlyCitySearches(unittest.TestCase):
         self.assertFalse(verdict["applies"])
         self.assertIsNone(verdict["score"])
 
+    def test_a_valueserp_page_three_is_not_judged(self):
+        data = load(PROVIDERS, "plumber-near-me-austin.valueserp.json")
+        data["search_parameters"]["page"] = 3
+        self.assertFalse(serp_poison.check(data)["applies"])
+
     def test_page_three_is_not_judged(self):
         data = load(EXAMPLES, "poisoned-plumber-near-me-austin.json")
         data["page"] = 3
