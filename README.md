@@ -10,6 +10,11 @@ page is poisoned. It is the v2 model Search Atlas runs on its own Google results
 same weights and the same scoring code. It needs plain Python 3.9 or newer and no other
 packages.
 
+> **About the accuracy figures.** Every accuracy figure for this model, in this README and in
+> [MODEL_CARD.md](MODEL_CARD.md), is measured against labels that AI models assigned. No
+> person has checked those labels. Treat the figures as estimates until a human check of the
+> labels is published.
+
 ## Check your SERPs
 
 Save one results page from your SERP provider as a JSON file, then run:
@@ -97,7 +102,8 @@ The `plain` format:
 - **It is a wrong-place detector.** 288 of the 290 poisoned pages in the training data
   showed the wrong place. Pages that are off-topic, or filled with forum pages, were too rare
   to learn.
-- **The labels come from AI judges, not people.** See [MODEL_CARD.md](MODEL_CARD.md).
+- **The labels come from AI judges, not people, and no person has checked them.** See
+  [MODEL_CARD.md](MODEL_CARD.md).
 - **Mobile is less proven than desktop.** The data held only 17 poisoned mobile pages in the
   held-out days.
 - **Your provider may score a little differently from Google's own HTML.** Providers count
@@ -141,4 +147,5 @@ term in [NOTICE](NOTICE):
 
 - Anyone who changes this detector and shares it must publish the source of their version
   under the same license. Running a changed version as a web service also counts as sharing.
-- Every copy or changed version must credit the original with a link to this repository.
+- Every copy or changed version must credit the original with a link to this repository,
+  https://github.com/manickbhan/serp-poisoning-detector.

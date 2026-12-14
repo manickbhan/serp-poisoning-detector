@@ -20,7 +20,7 @@ License version 3:
   notices, the attribution:
 
     Based on the SERP poisoning detector by Search Atlas,
-    <address of the public repository, filled in when it is published>
+    https://github.com/manickbhan/serp-poisoning-detector
 
 Under the license itself, anyone who distributes a modified version, or
 lets people use one over a network, must publish that version's complete
